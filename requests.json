@@ -1,0 +1,6 @@
+[
+  {"id":"r1","dataset":"fictional-vegetation-monthly","action":"publish_aggregate","audience":"public","attribution":"Synthetic dataset"},
+  {"id":"r2","dataset":"fictional-vegetation-monthly","action":"share_raw","audience":"public"},
+  {"id":"r3","dataset":"fictional-water-quality","action":"internal_research","audience":"university"},
+  {"id":"r4","dataset":"unlisted","action":"internal_research","audience":"university"}
+]
