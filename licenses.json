@@ -1,0 +1,4 @@
+[
+  {"dataset":"fictional-vegetation-monthly","expires":"2027-12-31","source":"Synthetic example; not an actual license","reviewed_by":"demo-reviewer","allowed":["internal_research","publish_aggregate"],"prohibited":["share_raw"],"audiences":["university","public"],"attribution_required":true},
+  {"dataset":"fictional-water-quality","expires":"2026-01-01","source":"Synthetic example","reviewed_by":"demo-reviewer","allowed":["internal_research"],"audiences":["university"]}
+]
