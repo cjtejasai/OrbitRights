@@ -1,0 +1,38 @@
+[
+  {
+    "request": "r1",
+    "dataset": "fictional-vegetation-monthly",
+    "decision": "ready_for_human_review",
+    "reasons": [
+      "documented checks passed"
+    ],
+    "source": "Synthetic example; not an actual license"
+  },
+  {
+    "request": "r2",
+    "dataset": "fictional-vegetation-monthly",
+    "decision": "blocked",
+    "reasons": [
+      "explicit restriction"
+    ],
+    "source": "Synthetic example; not an actual license"
+  },
+  {
+    "request": "r3",
+    "dataset": "fictional-water-quality",
+    "decision": "blocked",
+    "reasons": [
+      "expired license"
+    ],
+    "source": "Synthetic example"
+  },
+  {
+    "request": "r4",
+    "dataset": "unlisted",
+    "decision": "review_required",
+    "reasons": [
+      "missing license"
+    ],
+    "source": null
+  }
+]
